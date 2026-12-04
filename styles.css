@@ -890,13 +890,13 @@ ol.plain-list li { margin-bottom: 8px; }
   transform: rotate(180deg);
 }
 
-.club-c1 { background: #d9564d; }
-.club-c2 { background: #dd8b2e; }
-.club-c3 { background: #7ba53a; }
-.club-c4 { background: #2c9490; }
+.club-c1 { background: #c0392b; }
+.club-c2 { background: #b45f06; }
+.club-c3 { background: #4f7a1f; }
+.club-c4 { background: #1f7570; }
 .club-c5 { background: var(--blue); }
 .club-c6 { background: #7a5ea8; }
-.club-c7 { background: #c65b8a; }
+.club-c7 { background: #a8386a; }
 .club-c8 { background: #8a5a3b; }
 
 .club-detail-row td {
